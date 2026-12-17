@@ -13,5 +13,5 @@ Most of my work is private or internal. Selected artifacts are shared here.
 
 - [OpenLIT](https://github.com/openlit/openlit/pull/1874): Fixed missing duration metrics for failed non-streaming Ollama calls in the Python SDK.
 - [Oh My Pi](https://github.com/can1357/oh-my-pi/pull/17275): Made GitHub URL reads distinguish merged pull requests from those closed without merging.
-- [Narwhals](https://github.com/narwhals-dev/narwhals/pull/4252): Added a runnable example showing how pandas, PyArrow and Polars handle a field that first appears in a later row, and how to keep it with an explicit schema.
+- [Narwhals](https://github.com/narwhals-dev/narwhals/pull/4339): Added a helper for time-zone-aware test data. Seven DuckDB test cases previously marked as expected failures now pass.
 - [MTEB](https://github.com/embeddings-benchmark/mteb/pull/6343): Added strict-tie versions of two ARO image-text tasks, where a model that returns the same vector for every input scored 100%.
